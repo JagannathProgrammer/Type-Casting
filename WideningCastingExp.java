@@ -30,7 +30,7 @@ public class WideningCastingExp {
 
         System.out.println();
 
-        char Ch = 300;
+        char Ch = 'A';
         int I2 = Ch;
         long L2 = Ch;
         float F2 = Ch;
